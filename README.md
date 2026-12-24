@@ -34,6 +34,7 @@ Whether you're a developer, DevOps engineer, or business owner, keeping your web
 - [StatusCake](https://www.statuscake.com/) - Page speed, SSL, and uptime in one platform.
 - [Uptime.com](https://uptime.com/) - Multi-location monitoring with RUM.
 - [Site24x7](https://www.site24x7.com/) - Full-stack monitoring for websites and applications.
+- [IsDownNow](https://isdownnow.com/) - Free live website & server status checker across 3,300+ services with outage map.
 - [Datadog Synthetics](https://www.datadoghq.com/product/synthetic-monitoring/) - Enterprise monitoring integrated with APM.
 
 ### Developer Tools
